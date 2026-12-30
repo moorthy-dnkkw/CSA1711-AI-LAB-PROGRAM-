@@ -1,0 +1,86 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMcRsYcEzDQ11BJqXHLnl8h",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/moorthy-dnkkw/CSA1711-AI-LAB-PROGRAM-/blob/main/program%20-1\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "FotNPZEHFqX6",
+        "outputId": "6b799f23-3b80-4357-c2a1-c5caad94b8b3"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 10\n",
+            "Enter second number: 20\n",
+            "1. Addition\n",
+            "2. Subtraction\n",
+            "3. Multiplication\n",
+            "4. Division\n",
+            "Enter your choice: 2\n",
+            "Subtraction = -10\n"
+          ]
+        }
+      ],
+      "source": [
+        "a = int(input(\"Enter first number: \"))\n",
+        "b = int(input(\"Enter second number: \"))\n",
+        "\n",
+        "print(\"1. Addition\")\n",
+        "print(\"2. Subtraction\")\n",
+        "print(\"3. Multiplication\")\n",
+        "print(\"4. Division\")\n",
+        "\n",
+        "choice = int(input(\"Enter your choice: \"))\n",
+        "\n",
+        "if choice == 1:\n",
+        "    print(\"Addition =\", a + b)\n",
+        "\n",
+        "elif choice == 2:\n",
+        "    print(\"Subtraction =\", a - b)\n",
+        "\n",
+        "elif choice == 3:\n",
+        "    print(\"Multiplication =\", a * b)\n",
+        "\n",
+        "elif choice == 4:\n",
+        "    if b != 0:\n",
+        "        print(\"Division =\", a / b)\n",
+        "    else:\n",
+        "        print(\"Cannot divide by zero\")\n",
+        "\n",
+        "else:\n",
+        "    print(\"Invalid choice\")"
+      ]
+    }
+  ]
+}
